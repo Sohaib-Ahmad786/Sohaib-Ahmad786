@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Sohaib Ahmad 👋
 
-<!--
-**Sohaib-Ahmad786/Sohaib-Ahmad786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Web Developer  
+🚀 Passionate about building real-world applications  
 
-Here are some ideas to get you started:
+## 🔧 Tech Stack
+- HTML, CSS, JavaScript  
+- React.js, Node.js, Express.js  
+- PostgreSQL, Git  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Current Focus
+- Building full stack projects  
+- Improving backend & database skills  
+
+## 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/sohaib-ahmad-60b652353
